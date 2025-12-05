@@ -1,0 +1,432 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aloxs\\Desktop\\2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2776B421-191A-4C61-BCDA-57D0189C78CB}|BLL\\BLL.csproj|c:\\users\\aloxs\\desktop\\2\\bll\\services\\locationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2776B421-191A-4C61-BCDA-57D0189C78CB}|BLL\\BLL.csproj|solutionrelative:bll\\services\\locationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2776B421-191A-4C61-BCDA-57D0189C78CB}|BLL\\BLL.csproj|c:\\users\\aloxs\\desktop\\2\\bll\\profiles\\locationprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2776B421-191A-4C61-BCDA-57D0189C78CB}|BLL\\BLL.csproj|solutionrelative:bll\\profiles\\locationprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2776B421-191A-4C61-BCDA-57D0189C78CB}|BLL\\BLL.csproj|c:\\users\\aloxs\\desktop\\2\\bll\\profiles\\emergencyeventprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2776B421-191A-4C61-BCDA-57D0189C78CB}|BLL\\BLL.csproj|solutionrelative:bll\\profiles\\emergencyeventprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2776B421-191A-4C61-BCDA-57D0189C78CB}|BLL\\BLL.csproj|c:\\users\\aloxs\\desktop\\2\\bll\\dtos\\location\\updatelocationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2776B421-191A-4C61-BCDA-57D0189C78CB}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\location\\updatelocationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2776B421-191A-4C61-BCDA-57D0189C78CB}|BLL\\BLL.csproj|c:\\users\\aloxs\\desktop\\2\\bll\\dtos\\location\\locationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2776B421-191A-4C61-BCDA-57D0189C78CB}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\location\\locationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2776B421-191A-4C61-BCDA-57D0189C78CB}|BLL\\BLL.csproj|c:\\users\\aloxs\\desktop\\2\\bll\\dtos\\location\\createlocationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2776B421-191A-4C61-BCDA-57D0189C78CB}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\location\\createlocationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2776B421-191A-4C61-BCDA-57D0189C78CB}|BLL\\BLL.csproj|c:\\users\\aloxs\\desktop\\2\\bll\\dtos\\emergencyevent\\createemergencyeventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2776B421-191A-4C61-BCDA-57D0189C78CB}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\emergencyevent\\createemergencyeventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2776B421-191A-4C61-BCDA-57D0189C78CB}|BLL\\BLL.csproj|c:\\users\\aloxs\\desktop\\2\\bll\\dtos\\emergencyevent\\emergencyeventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2776B421-191A-4C61-BCDA-57D0189C78CB}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\emergencyevent\\emergencyeventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2776B421-191A-4C61-BCDA-57D0189C78CB}|BLL\\BLL.csproj|c:\\users\\aloxs\\desktop\\2\\bll\\dtos\\emergencyevent\\updateemergencyeventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2776B421-191A-4C61-BCDA-57D0189C78CB}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\emergencyevent\\updateemergencyeventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|c:\\users\\aloxs\\desktop\\2\\dal\\unitofwork\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|solutionrelative:dal\\unitofwork\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|c:\\users\\aloxs\\desktop\\2\\dal\\repositories\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|solutionrelative:dal\\repositories\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|c:\\users\\aloxs\\desktop\\2\\dal\\repositories\\interfaces\\ilocationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|solutionrelative:dal\\repositories\\interfaces\\ilocationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|c:\\users\\aloxs\\desktop\\2\\dal\\repositories\\interfaces\\iemergencyeventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|solutionrelative:dal\\repositories\\interfaces\\iemergencyeventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|c:\\users\\aloxs\\desktop\\2\\dal\\repositories\\impl\\locationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|solutionrelative:dal\\repositories\\impl\\locationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|c:\\users\\aloxs\\desktop\\2\\dal\\repositories\\impl\\emergencyeventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|solutionrelative:dal\\repositories\\impl\\emergencyeventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|c:\\users\\aloxs\\desktop\\2\\dal\\repositories\\impl\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|solutionrelative:dal\\repositories\\impl\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|c:\\users\\aloxs\\desktop\\2\\dal\\entities\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|c:\\users\\aloxs\\desktop\\2\\dal\\entities\\emergencyevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\emergencyevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|c:\\users\\aloxs\\desktop\\2\\dal\\ef\\emergencycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|solutionrelative:dal\\ef\\emergencycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|c:\\users\\aloxs\\desktop\\2\\dal\\ef\\efemergencyunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAFC5339-B46A-417B-A75E-9BF8C772EF7D}|DAL\\DAL.csproj|solutionrelative:dal\\ef\\efemergencyunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9FDC87F-C807-4154-BD90-93B2BA507FF6}|Tests\\Tests.csproj|c:\\users\\aloxs\\desktop\\2\\tests\\locationservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9FDC87F-C807-4154-BD90-93B2BA507FF6}|Tests\\Tests.csproj|solutionrelative:tests\\locationservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9FDC87F-C807-4154-BD90-93B2BA507FF6}|Tests\\Tests.csproj|c:\\users\\aloxs\\desktop\\2\\tests\\emergencyeventservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9FDC87F-C807-4154-BD90-93B2BA507FF6}|Tests\\Tests.csproj|solutionrelative:tests\\emergencyeventservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2776B421-191A-4C61-BCDA-57D0189C78CB}|BLL\\BLL.csproj|c:\\users\\aloxs\\desktop\\2\\bll\\services\\emergencyeventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2776B421-191A-4C61-BCDA-57D0189C78CB}|BLL\\BLL.csproj|solutionrelative:bll\\services\\emergencyeventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9FDC87F-C807-4154-BD90-93B2BA507FF6}|Tests\\Tests.csproj|c:\\users\\aloxs\\desktop\\2\\tests\\tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C9FDC87F-C807-4154-BD90-93B2BA507FF6}|Tests\\Tests.csproj|solutionrelative:tests\\tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LocationProfile.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\BLL\\Profiles\\LocationProfile.cs",
+              "RelativeDocumentMoniker": "BLL\\Profiles\\LocationProfile.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\BLL\\Profiles\\LocationProfile.cs",
+              "RelativeToolTip": "BLL\\Profiles\\LocationProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:33:42.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmergencyEventProfile.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\BLL\\Profiles\\EmergencyEventProfile.cs",
+              "RelativeDocumentMoniker": "BLL\\Profiles\\EmergencyEventProfile.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\BLL\\Profiles\\EmergencyEventProfile.cs",
+              "RelativeToolTip": "BLL\\Profiles\\EmergencyEventProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:33:39.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UpdateLocationDTO.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\BLL\\DTOs\\Location\\UpdateLocationDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\Location\\UpdateLocationDTO.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\BLL\\DTOs\\Location\\UpdateLocationDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\Location\\UpdateLocationDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:33:36.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LocationDTO.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\BLL\\DTOs\\Location\\LocationDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\Location\\LocationDTO.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\BLL\\DTOs\\Location\\LocationDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\Location\\LocationDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:33:35.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateLocationDTO.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\BLL\\DTOs\\Location\\CreateLocationDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\Location\\CreateLocationDTO.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\BLL\\DTOs\\Location\\CreateLocationDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\Location\\CreateLocationDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:33:34.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\Repositories\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repositories\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\Repositories\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "DAL\\Repositories\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:33:00.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ILocationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\Repositories\\Interfaces\\ILocationRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repositories\\Interfaces\\ILocationRepository.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\Repositories\\Interfaces\\ILocationRepository.cs",
+              "RelativeToolTip": "DAL\\Repositories\\Interfaces\\ILocationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:32:57.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LocationService.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\BLL\\Services\\LocationService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\LocationService.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\BLL\\Services\\LocationService.cs",
+              "RelativeToolTip": "BLL\\Services\\LocationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:20:30.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IEmergencyEventRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\Repositories\\Interfaces\\IEmergencyEventRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repositories\\Interfaces\\IEmergencyEventRepository.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\Repositories\\Interfaces\\IEmergencyEventRepository.cs",
+              "RelativeToolTip": "DAL\\Repositories\\Interfaces\\IEmergencyEventRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:32:57.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Location.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\Entities\\Location.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\Location.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\Entities\\Location.cs",
+              "RelativeToolTip": "DAL\\Entities\\Location.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:14:16.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\UnitOfWork\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "DAL\\UnitOfWork\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\UnitOfWork\\IUnitOfWork.cs",
+              "RelativeToolTip": "DAL\\UnitOfWork\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:24:21.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmergencyEventDTO.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\BLL\\DTOs\\EmergencyEvent\\EmergencyEventDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\EmergencyEvent\\EmergencyEventDTO.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\BLL\\DTOs\\EmergencyEvent\\EmergencyEventDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\EmergencyEvent\\EmergencyEventDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T07:59:26.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateEmergencyEventDTO.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\BLL\\DTOs\\EmergencyEvent\\CreateEmergencyEventDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\EmergencyEvent\\CreateEmergencyEventDTO.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\BLL\\DTOs\\EmergencyEvent\\CreateEmergencyEventDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\EmergencyEvent\\CreateEmergencyEventDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:00:03.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UpdateEmergencyEventDTO.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\BLL\\DTOs\\EmergencyEvent\\UpdateEmergencyEventDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\EmergencyEvent\\UpdateEmergencyEventDTO.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\BLL\\DTOs\\EmergencyEvent\\UpdateEmergencyEventDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\EmergencyEvent\\UpdateEmergencyEventDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:18:38.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmergencyEvent.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\Entities\\EmergencyEvent.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\EmergencyEvent.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\Entities\\EmergencyEvent.cs",
+              "RelativeToolTip": "DAL\\Entities\\EmergencyEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T07:58:21.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EmergencyContext.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\EF\\EmergencyContext.cs",
+              "RelativeDocumentMoniker": "DAL\\EF\\EmergencyContext.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\EF\\EmergencyContext.cs",
+              "RelativeToolTip": "DAL\\EF\\EmergencyContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:24:48.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EFEmergencyUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\EF\\EFEmergencyUnitOfWork.cs",
+              "RelativeDocumentMoniker": "DAL\\EF\\EFEmergencyUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\EF\\EFEmergencyUnitOfWork.cs",
+              "RelativeToolTip": "DAL\\EF\\EFEmergencyUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:24:57.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LocationServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\Tests\\LocationServiceTests.cs",
+              "RelativeDocumentMoniker": "Tests\\LocationServiceTests.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\Tests\\LocationServiceTests.cs",
+              "RelativeToolTip": "Tests\\LocationServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:26:20.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\Repositories\\Impl\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repositories\\Impl\\BaseRepository.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\Repositories\\Impl\\BaseRepository.cs",
+              "RelativeToolTip": "DAL\\Repositories\\Impl\\BaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:19:16.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EmergencyEventRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\Repositories\\Impl\\EmergencyEventRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repositories\\Impl\\EmergencyEventRepository.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\Repositories\\Impl\\EmergencyEventRepository.cs",
+              "RelativeToolTip": "DAL\\Repositories\\Impl\\EmergencyEventRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:19:03.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LocationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\Repositories\\Impl\\LocationRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repositories\\Impl\\LocationRepository.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\DAL\\Repositories\\Impl\\LocationRepository.cs",
+              "RelativeToolTip": "DAL\\Repositories\\Impl\\LocationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:19:25.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EmergencyEventServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\Tests\\EmergencyEventServiceTests.cs",
+              "RelativeDocumentMoniker": "Tests\\EmergencyEventServiceTests.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\Tests\\EmergencyEventServiceTests.cs",
+              "RelativeToolTip": "Tests\\EmergencyEventServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:10:43.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EmergencyEventService.cs",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\BLL\\Services\\EmergencyEventService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\EmergencyEventService.cs",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\BLL\\Services\\EmergencyEventService.cs",
+              "RelativeToolTip": "BLL\\Services\\EmergencyEventService.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T07:58:55.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\aloxs\\Desktop\\2\\Tests\\Tests.csproj",
+              "RelativeDocumentMoniker": "Tests\\Tests.csproj",
+              "ToolTip": "C:\\Users\\aloxs\\Desktop\\2\\Tests\\Tests.csproj",
+              "RelativeToolTip": "Tests\\Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-04T20:09:52.008Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
